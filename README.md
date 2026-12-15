@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://vercel.app" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:DBEAFE,50:FEF3C7,100:D9F99D&height=12&section=header" width="100%"/>
 
 # Sahana Devi R A
 **Electronics & Communication Engineering Student**
@@ -29,5 +29,5 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 ### Connect With Me
 [![LinkedIn](https://shields.io)](https://linkedin.com)
 
-<img src="https://vercel.app" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:DBEAFE,50:FEF3C7,100:D9F99D&height=12&section=footer"width="100%"/>
 </div>
