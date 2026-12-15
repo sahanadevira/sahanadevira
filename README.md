@@ -25,7 +25,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 ### GitHub Streak & Contributions
 
-<img src="https://streak-stats.demolab.com?user=sahanadevira&theme=default&hide_border=true&background=FFFFFF&ring=38BDF8&fire=FACC15&currStreakNum=16A085&sideNums=16A085&currStreakLabel=0284C7&sideLabels=65A30D&dates=94A3B8" width="420" alt="GitHub Streak and Contribution Statistics"/>
+<img src="https://streak-stats.demolab.com/?user=sahanadevira&theme=default&hide_border=true&background=FFFFFF&ring=38BDF8&fire=FACC15&currStreakNum=16A085&sideNums=16A085&currStreakLabel=0284C7&sideLabels=65A30D&dates=94A3B8&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false" width="420" alt="GitHub Total Contributions, Current Streak and Longest Streak"/>
 
 </div>
 
