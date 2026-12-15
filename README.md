@@ -1,46 +1,40 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=gradient&customColorList=20,23,30&text=Sahana%20Devi%20R%20A&fontSize=42&fontColor=365B67&animation=fadeIn&fontAlignY=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:DBEAFE,50:FEF3C7,100:D9F99D&height=12&section=header" width="100%"/>
 
-### Electronics and Communication Engineering Student
+# Sahana Devi R A
 
-*Curious about electronics, hardware, and the possibilities of technology.*
+**Electronics & Communication Engineering Student**
 
-</div>
-
----
-
-## About Me
-
-I'm an undergraduate Electronics and Communication Engineering student who enjoys exploring electronics, programming, and practical engineering.
-
-I love learning how things work, participating in hackathons, solving programming problems on SkillRack, and continuously improving through new experiences.
-
----
-
-## GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=sahanadevira&theme=default&hide_border=true&background=FFFFFF&ring=8DBFC5&fire=E8C978&currStreakNum=638D80&sideNums=638D80&currStreakLabel=638D80&sideLabels=829B91&dates=A0AAA3" width="75%"/>
+C/C++ &nbsp; · &nbsp; Electronics &nbsp; · &nbsp; Hardware
 
 </div>
 
 ---
 
-## Connect With Me
+### About Me
+
+I'm an undergraduate Electronics and Communication Engineering student interested in electronics, programming and practical engineering. I enjoy participating in hackathons, exploring ideas, and solving SkillRack programming problems to continuously improve my problem-solving skills.
+
+---
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sahanadevira/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-C2DFD0?style=for-the-badge&logo=linkedin&logoColor=365B67"/>
-</a>
+### GitHub Streak
+
+<img src="https://streak-stats.demolab.com?user=sahanadevira&theme=default&hide_border=true&background=FFFFFF&ring=8DBFC5&fire=E8C978&currStreakNum=638D80&sideNums=638D80&currStreakLabel=638D80&sideLabels=829B91&dates=A0AAA3" width="420" alt="GitHub Streak"/>
 
 </div>
 
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&section=footer&color=gradient&customColorList=20,23,30" width="100%"/>
+### Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-DBEAFE?style=flat-square&logo=linkedin&logoColor=365B67)](https://www.linkedin.com/in/sahanadevira/)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:DBEAFE,50:FEF3C7,100:D9F99D&height=12&section=footer" width="100%"/>
 
 </div>
