@@ -15,7 +15,9 @@ C/C++ &nbsp; · &nbsp; Electronics &nbsp; · &nbsp; Hardware
 
 ### About Me
 
-I'm an undergraduate Electronics and Communication Engineering student interested in electronics, programming and practical engineering. I enjoy participating in hackathons, exploring ideas, and solving SkillRack programming problems to continuously improve my problem-solving skills.
+I'm an undergraduate Electronics and Communication Engineering student with a curiosity for electronics, hardware, and the technology behind the things we use every day.
+
+I enjoy exploring new ideas, participating in hackathons, experimenting with practical solutions, and challenging myself through programming and problem-solving. I'm always eager to learn, build, and understand how things work beyond the classroom.
 
 ---
 
