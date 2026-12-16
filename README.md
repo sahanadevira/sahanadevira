@@ -16,6 +16,8 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 ---
 
+---
+
 <div align="center">
 
 ### Languages & Tools
@@ -28,12 +30,14 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 <img src="https://skillicons.dev/icons?i=github,vscode,arduino,git&theme=light" />
 
-<img src="https://img.shields.io/badge/NI%20Multisim-Circuit%20Simulation-2D8CBE?style=for-the-badge" />
+<img src="https://cdn.simpleicons.org/multisim/57B685" height="48" alt="NI Multisim"/>
+
+**NI Multisim**
 
 </div>
 
+---
 
-<div align="center">
 
 ### GitHub Streak 
 <img src="./profile/streak.svg" width="420" alt="GitHub Streak and Contribution Statistics"/>
