@@ -32,7 +32,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 <img src="https://cdn.simpleicons.org/multisim/57B685" height="48" alt="NI Multisim"/>
 
-**NI Multisim**
+**NI Multisim | Circuit Simulation**
 
 </div>
 
