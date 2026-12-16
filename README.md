@@ -18,6 +18,23 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 <div align="center">
 
+### Languages & Tools
+
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python&theme=light" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=github,vscode,arduino,git&theme=light" />
+
+<img src="https://img.shields.io/badge/NI%20Multisim-Circuit%20Simulation-2D8CBE?style=for-the-badge" />
+
+</div>
+
+
+<div align="center">
+
 ### GitHub Streak 
 <img src="./profile/streak.svg" width="420" alt="GitHub Streak and Contribution Statistics"/>
 
