@@ -28,7 +28,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=github,vscode,arduino,git&theme=light" />
+<img src="https://skillicons.dev/icons?i=github,vscode,arduino&theme=light" />
 
 <img src="https://cdn.simpleicons.org/multisim/57B685" height="48" alt="NI Multisim"/>
 
