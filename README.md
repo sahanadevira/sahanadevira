@@ -8,6 +8,7 @@ C/C++ &nbsp; · &nbsp; Electronics &nbsp; · &nbsp; Hardware
 </div>
 
 ---
+<div align="center">
 
 ![](https://komarev.com/ghpvc/?username=sahanadevira&color=blue&style=flat)
 
