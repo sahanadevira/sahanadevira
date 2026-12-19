@@ -7,6 +7,41 @@ on:
     branches:
       - main
   workflow_dispatch: # Lets you click "Run workflow" manually anytime
+name: Update streak stats
+
+on:
+  schedule:
+    - cron: "23 */4 * * *" # Runs at minute 23 every 4 hours to avoid peak GitHub queue delays
+  push:
+    branches:
+      - main
+  workflow_dispatch: # Lets you click "Run workflow" manually anytime
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          token: ${{ secrets.STREAK_STATS_TOKEN }}
+          options: user=sahanadevira&theme=default&hide_border=true&background=FFFFFF&ring=8DBFC5&fire=E8C978&currStreakNum=638D80&sideNums=638D80&currStreakLabel=638D80&sideLabels=829B91&dates=A0AAA3&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&timezone=Asia%2FKolkata
+          path: profile/streak.svg
+
+      - name: Commit streak stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add profile/streak.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update streak stats"
+            git pull --rebase origin main
+            git push
+          fi
 
 jobs:
   build:
