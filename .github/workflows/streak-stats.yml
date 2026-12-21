@@ -1,6 +1,6 @@
 name: Update streak stats
 
-on:
+on: 
   schedule:
     - cron: "23 */4 * * *" # Runs at minute 23 every 4 hours to avoid peak GitHub queue delays
   push:
