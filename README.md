@@ -24,7 +24,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 <div align="center">
 
-### Languages & Tools
+### Technical Arsenal
 
 **Programming Languages**
 
