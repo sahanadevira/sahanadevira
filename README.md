@@ -55,7 +55,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 ### Let's Build Something Together
 
-[![Let's Build Something Together](https://img.shields.io/badge/LinkedIn-DBEAFE?style=flat-square&logo=linkedin&logoColor=365B67)](https://www.linkedin.com/in/sahanadevira/)
+[![Linkedin](https://img.shields.io/badge/LinkedIn-DBEAFE?style=flat-square&logo=linkedin&logoColor=365B67)](https://www.linkedin.com/in/sahanadevira/)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:DBEAFE,50:FEF3C7,100:D9F99D&height=12&section=footer" width="100%"/>
 </div>
