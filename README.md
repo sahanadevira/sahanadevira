@@ -44,7 +44,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 <div align="center">
   
-### GitHub Streak 
+### Bits of Progress 
 <img src="./profile/streak.svg" width="420" alt="GitHub Streak and Contribution Statistics"/>
 
 </div>
