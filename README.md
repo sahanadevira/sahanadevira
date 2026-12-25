@@ -49,7 +49,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 <h2 align="center">🚀 Mission Logs — Flagship Builds</h2>
 <p align="center">ENGINEERING · HARDWARE · EMBEDDED SYSTEMS</p>
 
-<h3>⚡ Major Electronics Projects</h3>
+<h3>⚡ Major Hardware Projects</h3>
 
 <table>
 <tr>
