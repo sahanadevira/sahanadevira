@@ -198,7 +198,7 @@ Developing a circuit simulation tool with a focus on applying data structures an
 <b>Focus:</b> Advanced Circuit Simulation · DSA · C++ · Python
 
 <p>
-<img src="https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square">
+<img src="https://img.shields.io/badge/Status-In%20Development-blue?style=flat">
 </p>
 
 </td>
