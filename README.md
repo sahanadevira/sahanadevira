@@ -189,7 +189,7 @@ A word-guessing game that randomly selects a hidden word and challenges players 
 <b>Electronic Circuit Simulation & Analysis Tool</b>
 
 <p>
-<code>Data Structures</code><code>C++</code> <code>Python</code> 
+<code>C++</code> <code>Python</code> <code>Data Structures</code>
 <code>Algorithms</code>
 </p>
 
