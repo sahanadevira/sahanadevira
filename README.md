@@ -193,9 +193,9 @@ A word-guessing game that randomly selects a hidden word and challenges players 
 <code>Algorithms</code>
 </p>
 
-Developing a circuit simulation tool with a focus on applying data structures and algorithms to electronic circuit representation and analysis.
+Developing a circuit simulation tool that integrates environmental parameters into circuit design and simulation.
 
-<b>Focus:</b> Advanced Circuit Simulation · DSA · C++ · Python
+<b>Focus:</b> Circuit Simulation · Environmental Parameter Integration · Algorithm Design
 
 <p>
 <img src="https://img.shields.io/badge/Status-In%20Development-blue?style=flat">
