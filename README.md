@@ -7,8 +7,10 @@
 
 <p align="center">
   <a href="https://git.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=750&lines=Electronics+%26+Communication+Engineering;C%2FC%2B%2B+%7C+Digital+Electronics+%7C+Embedded+Systems
-" alt="Typing SVG" />
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</p>
+
 
   </a>
 </p>
