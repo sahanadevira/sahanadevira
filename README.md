@@ -30,12 +30,16 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 **Programming Languages**
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python" />
-
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=github,vscode,arduino" height="72" />
-<img src="./assets/circuit-icon.webp" height="72" alt="Circuit Design" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github,vscode,arduino" height="72" />
+  <img src="./assets/circuit-icon.webp" width="72" height="72" style="object-fit: contain; vertical-align: middle;" />
+</p>
 
+<p align="center">
+  <b>NI Multisim | Circuit Simulation</b>
+</p>
 **NI Multisim | Circuit Simulation**
 
 </div>
