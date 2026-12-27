@@ -194,11 +194,9 @@ Developing a circuit simulation tool that integrates environmental parameters in
 
 ### 🐍 Contribution Snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="Contribution Snake" src="https://githubusercontent.com" />
-</picture>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahanadevira/sahanadevira/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
 
 
 
