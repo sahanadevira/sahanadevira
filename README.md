@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Sahana Devi R A - Embedded Systems | Robotics | Digital Design" />
+  <img src="./header.svg" width="100%" alt="SAHANA DEVI R A - Embedded Systems | Robotics | Digital Design" />
 </p>
-# Sahana Devi R A
+
 
 <p align="center">
   <a href="https://git.io">
