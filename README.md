@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
+    <img src="https://demolab.com?Electronic & Communication Engineering " alt="Typing SVG" />
   </a>
 </p>
 
