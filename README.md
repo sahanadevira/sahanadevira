@@ -202,7 +202,7 @@ Developing a circuit simulation tool that integrates environmental parameters in
 ---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/YOUR-USERNAME">
+  <a href="https://www.linkedin.com/in/sahanadevira">
     <img src="./nebula.svg" width="100%" alt="Let's Build Something Together - connect on LinkedIn" />
   </a>
 </div>
