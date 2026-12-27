@@ -175,7 +175,9 @@ Developing a circuit simulation tool that integrates environmental parameters in
 </table>
 
 ---
+
 <div align="center">
+  
 ## 📈 Bits of Progress
 
 <img src="./profile/streak.svg" width="420" alt="GitHub Streak and Contribution Statistics"/>
