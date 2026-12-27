@@ -30,6 +30,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 **Programming Languages**
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python" />
+
 **Tools & Platforms**
 
 <p align="center">
@@ -40,13 +41,7 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 <p align="center">
   <b>NI Multisim | Circuit Simulation</b>
 </p>
-**NI Multisim | Circuit Simulation**
 
-</div>
-
----
-
-<div align="center">
 
 # 🚀 Mission Logs — Flagship Builds
 
