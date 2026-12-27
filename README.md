@@ -5,9 +5,12 @@
 
 # Sahana Devi R A
 
-### Electronics & Communication Engineering Student
+<p align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</p>
 
-**C/C++　·　Electronics　·　Hardware**
 
 <img src="https://komarev.com/ghpvc/?username=sahanadevira&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
