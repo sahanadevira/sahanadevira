@@ -209,7 +209,7 @@ Developing a circuit simulation tool that integrates environmental parameters in
 </a>
 
 <p align="center">
-  <img src="./footer.svg" width="100%" alt="Footer banner" />
+  <img src="./nebula.svg" width="100%" alt="Animated nebula banner" />
 </p>
 
 </div>
