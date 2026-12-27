@@ -175,14 +175,11 @@ Developing a circuit simulation tool that integrates environmental parameters in
 </table>
 
 ---
-
-<div align="center">
-
 ## 📈 Bits of Progress
 
-**Contribution Activity**
+<img src="./profile/streak.svg" width="420" alt="GitHub Streak and Contribution Statistics"/>
 
-<img src="https://ghchart.rshah.org/40916c/sahanadevira" alt="Sahana's GitHub Contribution Chart" width="100%" />
+</div>
 
 ### 🐍 Contribution Snake
 
