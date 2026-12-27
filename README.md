@@ -1,7 +1,8 @@
 
 <div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=12&color=gradient&section=header" width="100%" />
 
 # Sahana Devi R A
 
