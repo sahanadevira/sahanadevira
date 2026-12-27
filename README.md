@@ -197,19 +197,10 @@ Developing a circuit simulation tool that integrates environmental parameters in
 </p>
 
 
-
 ---
 
 <div align="center">
-
-## Let's Build Something Together
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
-</a>
-
-<p align="center">
-  <img src="./nebula.svg" width="100%" alt="Animated nebula banner" />
-</p>
-
+  <a href="https://www.linkedin.com/in/YOUR-USERNAME">
+    <img src="./nebula.svg" width="100%" alt="Let's Build Something Together - connect on LinkedIn" />
+  </a>
 </div>
