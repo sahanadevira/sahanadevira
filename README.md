@@ -201,7 +201,7 @@ Developing a circuit simulation tool that integrates environmental parameters in
 ## Let's Build Something Together
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=12&color=gradient&section=footer" width="100%" />
