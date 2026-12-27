@@ -33,8 +33,8 @@ I enjoy exploring new ideas, participating in hackathons, experimenting with pra
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=github,vscode,arduino" />
-<img src="https://cdn.simpleicons.org/labview/FFDB00" height="48" alt="NI Multisim" />
+<img src="https://skillicons.dev/icons?i=github,vscode,arduino" height="72" />
+<img src="./assets/circuit-icon.webp" height="72" alt="Circuit Design" />
 
 **NI Multisim | Circuit Simulation**
 
