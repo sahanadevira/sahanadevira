@@ -208,6 +208,8 @@ Developing a circuit simulation tool that integrates environmental parameters in
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=12&color=gradient&section=footer" width="100%" />
+<p align="center">
+  <img src="./footer.svg" width="100%" alt="Footer banner" />
+</p>
 
 </div>
