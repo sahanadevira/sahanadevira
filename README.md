@@ -1,9 +1,6 @@
-
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
-
-
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Sahana Devi R A - Embedded Systems | Robotics | Digital Design" />
+</p>
 # Sahana Devi R A
 
 <p align="center">
