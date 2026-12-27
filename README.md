@@ -1,24 +1,205 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:061A12,50:0B3D24,100:9ACD32&text=SAHANA%20DEVI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=BEYOND%20THE%20OMNITRIX%20%7C%20ENGINEERING%20THE%20FUTURE&descSize=13&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=12&color=gradient&section=header" width="100%" />
 
-### ⌬ OMNIVERSE COMMAND CENTER
+# Sahana Devi R A
 
-**ECE Undergraduate | Embedded Systems | Electronics & Hardware**
+### Electronics & Communication Engineering Student
 
-*Exploring the universe, one circuit and one line of code at a time.*
+**C/C++　·　Electronics　·　Hardware**
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL) · [Projects](https://github.com/sahanadevira?tab=repositories)
+<img src="https://komarev.com/ghpvc/?username=sahanadevira&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
 
 ---
 
-## ⌬ 01. THE ENGINEER
+## 🧩 About Me
 
-```text
-IDENTITY      : Electronics & Communication Engineer
-MISSION       : Building intelligent hardware systems
-CORE SYSTEMS  : C | C++ | Python | Digital Electronics
-EXPLORATION   : Embedded Systems | PCB Design | Verilog
-DESTINATION   : Space Technology | ISRO
+I'm an undergraduate Electronics and Communication Engineering student with a curiosity for electronics, hardware, and the technology behind the things we use every day.
+
+I enjoy exploring new ideas, participating in hackathons, experimenting with practical solutions, and challenging myself through programming and problem-solving. I'm always eager to learn, build, and understand how things work beyond the classroom.
+
+---
+
+<div align="center">
+
+## Technical Arsenal
+
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=github,vscode,arduino" />
+
+**NI Multisim | Circuit Simulation**
+
+</div>
+
+---
+
+<div align="center">
+
+# 🚀 Mission Logs — Flagship Builds
+
+ENGINEERING · HARDWARE · EMBEDDED SYSTEMS
+
+</div>
+
+### ⚡ Major Hardware Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💧 AquaNovaZ
+
+**Smart Water Purification & Quality Monitoring System**
+
+`ESP32` `Embedded C` `DS18B20` `pH Sensor` `TDS Sensor` `Turbidity Sensor`
+
+A portable water purification and monitoring prototype integrating ESP32-based sensor systems, human-powered energy generation and multi-stage natural filtration.
+
+**Focus:** Embedded Systems · Sensor Integration · Water Quality Monitoring · Sustainable Engineering
+
+**Role:** Team Lead — SIH 2026
+
+▶️ [Watch Demo](https://www.youtube.com/watch?v=EagM0zS0Ixw)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 Rocket Launch Control Panel
+
+**Digital Rocket Launch Sequence Prototype**
+
+`NE555` `74LS192` `74LS47` `Logic Gates` `SG90 Servo` `NI Multisim` `PCB`
+
+An electronics-based prototype simulating rocket launch control operations through digital counters, timer circuits, logic gates, display units and servo-based actuation.
+
+**Focus:** Digital Electronics · Circuit Design · Countdown Control · Hardware Prototyping
+
+⌘ [View Repository](https://github.com/sahanadevira/MiniProject-I-RocketLaunchControlPanel)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 Bluetooth-Controlled Hover Boat
+
+**Wireless Mobile-Controlled Boat**
+
+`Arduino UNO` `Bluetooth Module` `L298N` `DC Motors` `Bluetooth`
+
+Designed and implemented a Bluetooth-controlled boat that receives commands from a smartphone to perform forward, backward, left, right and stop movements.
+
+**Focus:** Wireless Communication · Motor Control · Embedded Systems · Hardware Interfacing
+
+⌘ [View Repository](https://github.com/sahanadevira/Robofest-26_HoverBoat)
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+### 💻 Software & Data Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Healthcare Data Analysis
+
+**Healthcare Analytics Dashboard**
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Plotly` `Streamlit`
+
+Analyzed healthcare datasets through data cleaning, exploratory analysis and interactive visualizations, presenting insights through a Streamlit dashboard.
+
+**Focus:** Data Analysis · Data Visualization · Dashboard Development
+
+**Internship:** Unified Mentor
+
+⌘ [View Repository](https://github.com/sahanadevira/UnifiedMentor-HealthCareAnalysis-Internship)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Hangman — Word Guessing Game
+
+**Python-Based Interactive Game**
+
+`Python 3` `Random Module` `Lists` `Strings`
+
+A word-guessing game that randomly selects a hidden word and challenges players to reveal it through individual letter guesses within a limited number of attempts.
+
+**Focus:** Problem Solving · Algorithm Design · Python Fundamentals · Game Logic
+
+**Internship:** CodeAlpha
+
+⌘ [View Repository](https://github.com/sahanadevira/CodeAlpha-Internship)
+
+</td>
+</tr>
+</table>
+
+### 🔬 Currently Building
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Circuit Simulation Pro
+
+**Electronic Circuit Simulation & Analysis Tool**
+
+`C++` `Python` `Data Structures` `Algorithms`
+
+Developing a circuit simulation tool that integrates environmental parameters into circuit design and simulation.
+
+**Focus:** Circuit Simulation · Environmental Parameter Integration · Algorithm Design
+
+<kbd>STATUS</kbd> <kbd>IN DEVELOPMENT</kbd>
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 📈 Bits of Progress
+
+**Contribution Activity**
+
+<img src="https://ghchart.rshah.org/40916c/sahanadevira" alt="Sahana's GitHub Contribution Chart" width="100%" />
+
+### 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/sahanadevira/sahanadevira/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+## Let's Build Something Together
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=12&color=gradient&section=footer" width="100%" />
+
+</div>
